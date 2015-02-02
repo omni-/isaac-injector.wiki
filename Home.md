@@ -1,3 +1,3 @@
 Welcome to the isaac-injector wiki!  
-I should work on this now.
---YourRuler
+
+http://omni-.github.io/isaac-injector/
